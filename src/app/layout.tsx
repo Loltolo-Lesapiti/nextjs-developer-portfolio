@@ -1,5 +1,6 @@
 import { ThemeProvider } from "../components/layout/theme-provider";
 import { Navbar } from "../components/layout/navbar";
+import Footer from "../components/layout/Footer";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -34,6 +35,7 @@ export default function RootLayout({
           <main className="pt-20">
             {children}
           </main>
+          <Footer />
         </ThemeProvider>
       </body>
     </html>
