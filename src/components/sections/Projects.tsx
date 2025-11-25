@@ -3,6 +3,9 @@
 import { useRef } from "react";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/src/components/ui/card";
 import { Badge } from "@/src/components/ui/badge";
+import projects from "@/src/data/projects";
+
+
 import Image from "next/image";
 import { ArrowLeft, ArrowRight, Github, ExternalLink } from "lucide-react";
 
@@ -15,54 +18,6 @@ export default function ProjectsSection() {
     const cardWidth = slider.firstChild?.clientWidth || 300;
     slider.scrollBy({ left: direction === "right" ? cardWidth : -cardWidth, behavior: "smooth" });
   };
-
-  const projects = [
-    {
-      title: "Project One",
-      description:
-        "A modern full-stack application built with Next.js, Rails API, and PostgreSQL.",
-      image: "/images/project1.jpg",
-      tech: ["Next.js", "Rails", "PostgreSQL"],
-      github: "#",
-      live: "#",
-    },
-    {
-      title: "Project Two",
-      description:
-        "A clean and performant dashboard interface using React and Tailwind CSS.",
-      image: "/images/project1.jpg",
-      tech: ["React", "Tailwind", "API"],
-      github: "#",
-      live: "#",
-    },
-    {
-      title: "Project Three",
-      description:
-        "A scalable backend service with Ruby on Rails and JWT authentication.",
-      image: "/images/project1.jpg",
-      tech: ["Rails", "JWT", "PostgreSQL"],
-      github: "#",
-      live: "#",
-    },
-    {
-      title: "Project Four",
-      description:
-        "A responsive landing page built with Next.js and ShadCN UI.",
-      image: "/images/project1.jpg",
-      tech: ["Next.js", "ShadCN", "Tailwind"],
-      github: "#",
-      live: "#",
-    },
-    {
-      title: "Project Five",
-      description:
-        "An automation tool built on Ruby for data processing and reporting.",
-      image: "/images/project1.jpg",
-      tech: ["Ruby", "CLI", "Automation"],
-      github: "#",
-      live: "#",
-    },
-  ];
 
   return (
     <section className="w-full py-20 md:py-32 bg-background" id="projects">

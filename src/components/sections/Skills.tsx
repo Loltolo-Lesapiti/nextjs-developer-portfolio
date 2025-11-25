@@ -31,7 +31,7 @@ export default function SkillsSection() {
   };
 
   return (
-    <section className="w-full py-14 md:py-20 bg-muted/10" id="skills">
+    <section className="w-full bg-muted/10" id="skills">
       <div className="container mx-auto px-6 md:px-12">
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-10">
           My <span className="text-primary">Tech Stack</span>

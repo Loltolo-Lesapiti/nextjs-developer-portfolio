@@ -3,20 +3,12 @@
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
-import { Button } from "../ui/button";
 import { ThemeToggle } from "../ui/theme-toggle";
+import navLinks from "@/src/data/navlinks"
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
   const [shadow, setShadow] = useState(false);
-
-  const navLinks = [
-    { name: "Home", href: "/" },
-    { name: "Skills", href: "/#skills" },
-    { name: "Projects", href: "/#projects" },
-    { name: "About", href: "/#about" },
-    { name: "Contact", href: "/#contact" },
-  ];
 
   // Add shadow on scroll for separation
   useEffect(() => {
@@ -30,7 +22,7 @@ export function Navbar() {
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="font-bold text-xl md:text-2xl tracking-wide hover:text-primary transition-colors">
-          Petro.dev
+          Lesapiti.dev
         </Link>
 
         {/* Desktop Nav */}

@@ -6,7 +6,7 @@ import { ArrowRight, Download, Code, Server, Database } from "lucide-react";
 // Modern developer hero section (Split Layout + Floating Tech Icons)
 export default function HeroSection() {
   return (
-    <section className="relative w-full py-28 md:py-36 lg:py-44 overflow-hidden bg-background">
+    <section className="relative w-full py-20 md:py-28 lg:py-36 overflow-hidden bg-background">
       <div className="container mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center gap-16">
         {/* Left side: Text */}
         <div className="flex-1 space-y-6">

@@ -13,7 +13,7 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section className="relative bg-muted/5 dark:bg-muted/10 py-24 md:py-32">
+      <section className="relative bg-muted/5 dark:bg-muted/10">
         <AboutSection />
       </section>
 
