@@ -12,23 +12,23 @@ export default function Home() {
         <HeroSection />
       </section>
 
-      {/* About Section */}
-      <section className="relative bg-muted/5 dark:bg-muted/10">
+     {/* About Section */}
+     <section className="relative bg-muted/5 dark:bg-muted/10 -mt-12 md:-mt-16">
         <AboutSection />
       </section>
 
       {/* Projects Section */}
-      <section className="relative bg-background dark:bg-zinc-900 py-24 md:py-32">
+      <section className="relative bg-background dark:bg-zinc-900 -mt-12 md:-mt-16">
         <ProjectsSection />
       </section>
 
       {/* Skills Section */}
-      <section className="relative bg-muted/10 dark:bg-zinc-800 py-24 md:py-32">
+      <section className="relative bg-muted/10 dark:bg-zinc-800 -mt-12 md:-mt-16">
         <SkillsSection />
       </section>
 
       {/* Contact Section */}
-      <section className="relative bg-background/30 dark:bg-zinc-900 py-24 md:py-32">
+      <section className="relative bg-background/30 dark:bg-zinc-900 -mt-12 md:-mt-16">
         <ContactSection />
       </section>
     </div>
