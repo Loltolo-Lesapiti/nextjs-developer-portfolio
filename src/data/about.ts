@@ -2,7 +2,7 @@ const aboutData = {
     heading: "About Me",
     subheading: "Passionate about creating exceptional digital experiences",
   
-    profileImage: "/images/profile.jpg",
+    profileImage: "/images/profile.png",
     profileAlt: "Petro Lesapiti",
   
     intro: `
