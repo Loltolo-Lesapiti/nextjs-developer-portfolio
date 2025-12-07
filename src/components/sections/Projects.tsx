@@ -9,16 +9,22 @@ import Image from "next/image";
 import { ChevronLeft, ChevronRight, Github, ExternalLink, Sparkles } from "lucide-react";
 
 export default function ProjectsSection() {
-  const sliderRef = useRef(null);
+  // Typed as HTMLDivElement | null
+  const sliderRef = useRef<HTMLDivElement>(null);
 
-  const scrollByCard = (direction) => {
+  // direction is now explicitly "left" | "right"
+  const scrollByCard = (direction: "left" | "right") => {
     const slider = sliderRef.current;
     if (!slider) return;
-    const cardWidth = slider.firstChild?.clientWidth || 300;
+
+    // Cast firstChild to HTMLElement to access clientWidth
+    const firstCard = slider.firstChild as HTMLElement | null;
+    const cardWidth = firstCard?.clientWidth || 300;
     const gap = 24; // 6 * 4px (gap-6)
-    slider.scrollBy({ 
-      left: direction === "right" ? cardWidth + gap : -(cardWidth + gap), 
-      behavior: "smooth" 
+
+    slider.scrollBy({
+      left: direction === "right" ? cardWidth + gap : -(cardWidth + gap),
+      behavior: "smooth",
     });
   };
 
@@ -31,7 +37,6 @@ export default function ProjectsSection() {
       </div>
 
       <div className="container mx-auto px-6 md:px-12 relative z-10">
-        
         {/* Section Header */}
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-12 gap-6">
           <div className="space-y-3">
@@ -72,7 +77,7 @@ export default function ProjectsSection() {
         <div
           ref={sliderRef}
           className="flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory pb-6 scrollbar-hide"
-          style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+          style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
         >
           {projects.map((project, i) => (
             <Card
@@ -93,21 +98,12 @@ export default function ProjectsSection() {
                   
                   {/* Quick action buttons on hover */}
                   <div className="absolute inset-0 flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100 transition-all duration-500 transform translate-y-4 group-hover:translate-y-0">
-                    <Button 
-                      size="sm" 
-                      className="shadow-lg"
-                      asChild
-                    >
+                    <Button size="sm" className="shadow-lg" asChild>
                       <a href={project.github} target="_blank" rel="noopener noreferrer">
                         <Github className="h-4 w-4 mr-2" /> Code
                       </a>
                     </Button>
-                    <Button 
-                      size="sm" 
-                      variant="secondary" 
-                      className="shadow-lg"
-                      asChild
-                    >
+                    <Button size="sm" variant="secondary" className="shadow-lg" asChild>
                       <a href={project.live} target="_blank" rel="noopener noreferrer">
                         <ExternalLink className="h-4 w-4 mr-2" /> Demo
                       </a>
@@ -130,9 +126,9 @@ export default function ProjectsSection() {
                 {/* Tech Stack Badges */}
                 <div className="flex flex-wrap gap-2 pt-2">
                   {project.tech.map((t, idx) => (
-                    <Badge 
-                      key={idx} 
-                      variant="secondary" 
+                    <Badge
+                      key={idx}
+                      variant="secondary"
                       className="px-3 py-1 text-xs font-medium hover:bg-primary/20 transition-colors"
                     >
                       {t}
@@ -142,17 +138,17 @@ export default function ProjectsSection() {
 
                 {/* Links - Desktop fallback */}
                 <div className="flex items-center gap-4 pt-3 border-t border-border/40 md:hidden">
-                  <a 
-                    href={project.github} 
-                    target="_blank" 
+                  <a
+                    href={project.github}
+                    target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-sm font-medium hover:text-primary transition-colors"
                   >
                     <Github className="h-4 w-4" /> GitHub
                   </a>
-                  <a 
-                    href={project.live} 
-                    target="_blank" 
+                  <a
+                    href={project.live}
+                    target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 text-sm font-medium hover:text-primary transition-colors"
                   >
@@ -167,8 +163,8 @@ export default function ProjectsSection() {
         {/* Scroll hint indicator */}
         <div className="flex justify-center mt-8 gap-2">
           {projects.map((_, i) => (
-            <div 
-              key={i} 
+            <div
+              key={i}
               className="h-1.5 w-8 rounded-full bg-muted hover:bg-primary/30 transition-colors cursor-pointer"
             ></div>
           ))}

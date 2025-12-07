@@ -10,7 +10,15 @@ import {
   footerSocialLinks,
 } from "@/src/data/footer";
 
-const icons = { Github, Linkedin, Mail };
+// Define the icon map with proper typing
+const icons = {
+  Github,
+  Linkedin,
+  Mail,
+} as const;
+
+// Type for valid icon names
+type IconName = keyof typeof icons;
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -62,12 +70,13 @@ export default function Footer() {
             <h4 className="text-lg font-bold mb-4">Connect</h4>
             <div className="flex gap-3">
               {footerSocialLinks.map(({ icon, href, label, color }) => {
-                const Icon = icons[icon];
+                const Icon = icons[icon as IconName];
                 return (
                   <Link
                     key={label}
                     href={href}
                     target="_blank"
+                    rel="noopener noreferrer"
                     className={`p-3 rounded-lg bg-muted/50 hover:bg-muted transition-all duration-300 hover:scale-110 ${color}`}
                     aria-label={label}
                   >

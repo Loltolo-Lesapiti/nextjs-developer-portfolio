@@ -14,7 +14,7 @@ const icons = { MapPin, Clock, Mail, Github, Linkedin };
 export default function ContactSection() {
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
     setTimeout(() => setIsSubmitting(false), 1500);
