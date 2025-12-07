@@ -1,9 +1,8 @@
 const navLinks = [
-    { name: "Home", href: "/" },
-    { name: "Skills", href: "/#skills" },
-    { name: "Projects", href: "/#projects" },
-    { name: "About", href: "/#about" },
-    { name: "Contact", href: "/#contact" },
-  ];
+  { name: "Home", href: "/" },
+  { name: "Projects", href: "#projects" },
+  { name: "About", href: "/about" },
+  { name: "Contact", href: "/contact" },
+];
 
-  export default navLinks
+export default navLinks;
