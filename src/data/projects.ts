@@ -21,7 +21,7 @@ const projects: Project[] = [
   {
     title: "Pista Strategies",
     description: "A polished, high-performance website built for a business consulting agency. It features a sleek modern interface, fully responsive design, optimized SEO, and a clean service-driven layout. One of my most refined builds, showcasing strong attention to detail and user-focused design.",
-    image: "/images/pista.png",
+    image: "/images/pista.PNG",
     tech: ["React", "Tailwind", "API"],
     github: "https://github.com/Loltolo-Lesapiti/pista_strategies",
     live: "https://pista-strategies-jcss.vercel.app/",
@@ -29,7 +29,7 @@ const projects: Project[] = [
   {
     title: "Taas Homes",
     description: "A modern real estate website showcasing property listings and company services.Featuring a clean layout, responsive design, and smooth user experience.",
-    image: "/images/realestate.png",
+    image: "/images/realestate.PNG",
     tech: ["JavaScript", "HTML", "CSS"],
     github: "https://github.com/Loltolo-Lesapiti/Taas-Real-Estate",
     live: "https://serene-narwhal-d33027.netlify.app/",
@@ -37,7 +37,7 @@ const projects: Project[] = [
   {
     title: "Landing Page",
     description: "A visually polished landing page expertly implemented from a Figma design. Delivers a clean layout, smooth interactions, and fully responsive sections that stay true to the original design vision.",
-    image: "/images/landing.png",
+    image: "/images/landing.PNG",
     tech: ["JavaScript", "React", "TailwindCSS"],
     github: "https://github.com/Loltolo-Lesapiti/courseFinder-UI",
     live: "https://neon-gelato-82f4e6.netlify.app/",
@@ -45,7 +45,7 @@ const projects: Project[] = [
   {
     title: "Previous Portfolio",
     description: "My earlier portfolio template, showcasing some of my older projects and experiments.Still online for reference and nostalgia..",
-    image: "/images/portfolio.png",
+    image: "/images/portfolio.PNG",
     tech: ["JavaScript", "HTML", "CSS"],
     github: "https://github.com/Loltolo-Lesapiti/Portfolio",
     live: "https://exquisite-crostata-c7945e.netlify.app/",
