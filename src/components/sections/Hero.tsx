@@ -9,14 +9,14 @@ import techIcons from "@/src/data/techIcons";
 
 export default function HeroSection() {
   return (
-    <section className="relative w-full min-h-[calc(100vh-4rem)] py-20 md:py-28 lg:py-36 overflow-hidden bg-background">
+    <section className="relative w-full py-16 md:py-20 lg:py-24 overflow-hidden bg-background">
       
       <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-background to-purple-500/5 pointer-events-none"></div>
 
-      <div className="container mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center gap-12 md:gap-16 relative z-10">
+      <div className="container mx-auto px-6 md:px-12 flex flex-col md:flex-row items-center gap-10 md:gap-12 relative z-10">
 
         {/* LEFT SIDE • TEXT */}
-        <div className="flex-1 space-y-6 animate-in fade-in slide-in-from-left duration-700">
+        <div className="flex-1 space-y-5 animate-in fade-in slide-in-from-left duration-700">
           <div className="inline-block">
             <span className="px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20">
               {heroData.availability}
@@ -36,7 +36,7 @@ export default function HeroSection() {
             {heroData.description}
           </p>
 
-          <div className="flex flex-wrap gap-4 pt-6">
+          <div className="flex flex-wrap gap-4 pt-4">
             {/* Primary Button */}
             <Link href={heroData.buttons.primary.href}>
               <Button size="lg" className="px-8 py-6 text-base font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-200">
@@ -59,12 +59,12 @@ export default function HeroSection() {
         </div>
 
         {/* RIGHT SIDE • FLOATING TECH ICONS */}
-        <div className="flex-1 relative h-[360px] md:h-[460px] flex items-center justify-center animate-in fade-in slide-in-from-right duration-700 delay-200">
-          <div className="relative w-[340px] h-[340px] md:w-[420px] md:h-[420px]">
+        <div className="flex-1 relative h-[320px] md:h-[380px] flex items-center justify-center animate-in fade-in slide-in-from-right duration-700 delay-200">
+          <div className="relative w-[300px] h-[300px] md:w-[380px] md:h-[380px]">
 
             <div className="absolute inset-0 rounded-full bg-gradient-to-br from-primary/30 via-purple-500/20 to-blue-500/20 blur-3xl opacity-60 animate-pulse"></div>
 
-            <div className="absolute inset-0 grid grid-cols-4 gap-6 md:gap-8 p-8 md:p-12 items-center justify-items-center">
+            <div className="absolute inset-0 grid grid-cols-4 gap-5 md:gap-7 p-8 md:p-10 items-center justify-items-center">
               {techIcons.map((icon, index) => (
                 <img
                   key={index}

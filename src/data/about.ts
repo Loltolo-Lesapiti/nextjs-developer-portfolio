@@ -1,5 +1,5 @@
 const aboutData = {
-    heading: "About Me",
+    heading: "About",
     subheading: "Passionate about creating exceptional digital experiences",
   
     profileImage: "/images/profile.png",
