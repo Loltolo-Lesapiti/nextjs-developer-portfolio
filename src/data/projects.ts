@@ -13,9 +13,9 @@ const projects: Project[] = [
   {
   title: "Lala Serenity",
   description: "A full-stack hospitality and property management platform for Lala Serenity Kenya. It covers online bookings, a guest-facing website, and internal tools for staff, backed by a Rails API and PostgreSQL. Built with security in mind, with role-based access controls and vulnerability monitoring, and deployed on Vercel and Cloudflare for high availability.",
-  image: "/images/lalaserenity.jpg",
+  image: "/images/lala_serenity.PNG",
   tech: ["Next.js", "Rails", "PostgreSQL", "Vercel", "Cloudflare"],
-  github: "#",
+  github: "https://github.com/lalasereny/Qkejani_Frontend",
   live: "https://lalaserenity.com/",
  },
   {
