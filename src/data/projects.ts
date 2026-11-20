@@ -10,14 +10,14 @@ export type Project = {
 };
 
 const projects: Project[] = [
-  // {
-  //   title: "Project One",
-  //   description: "A modern full-stack application built with Next.js, Rails API, and PostgreSQL.",
-  //   image: "/images/project1.jpg",
-  //   tech: ["Next.js", "Rails", "PostgreSQL"],
-  //   github: "#",
-  //   live: "#",
-  // },
+  {
+  title: "Lala Serenity",
+  description: "A full-stack hospitality and property management platform for Lala Serenity Kenya. It covers online bookings, a guest-facing website, and internal tools for staff, backed by a Rails API and PostgreSQL. Built with security in mind, with role-based access controls and vulnerability monitoring, and deployed on Vercel and Cloudflare for high availability.",
+  image: "/images/lalaserenity.jpg",
+  tech: ["Next.js", "Rails", "PostgreSQL", "Vercel", "Cloudflare"],
+  github: "#",
+  live: "https://lalaserenity.com/",
+ },
   {
     title: "Pista Strategies",
     description: "A polished, high-performance website built for a business consulting agency. It features a sleek modern interface, fully responsive design, optimized SEO, and a clean service-driven layout. One of my most refined builds, showcasing strong attention to detail and user-focused design.",
