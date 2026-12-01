@@ -41,7 +41,7 @@ export default function ProjectsSection() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-12 gap-6">
           <div className="space-y-3">
             <div className="flex items-center gap-2">
-              <Sparkles className="h-6 w-6 text-primary" />
+              {/* <Sparkles className="h-6 w-6 text-primary" /> */}
               <h2 className="text-4xl md:text-5xl font-extrabold tracking-tight">
                 Featured <span className="bg-gradient-to-r from-primary via-primary to-purple-600 bg-clip-text text-transparent">Projects</span>
               </h2>
