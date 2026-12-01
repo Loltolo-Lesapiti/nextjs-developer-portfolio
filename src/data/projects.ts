@@ -11,13 +11,13 @@ export type Project = {
 
 const projects: Project[] = [
   {
-    title: "Lala Serenity",
-    description: "A comprehensive property management platform featuring secure user authentication, property search, and automated host payouts integrated via M-Pesa B2C. Built to deliver a seamless, high-performance booking and management experience.",
-    image: "/images/serenity.PNG", 
-    tech: ["Django", "PostgreSQL", "Next.js", "M-Pesa API"],
-    github: "https://github.com/Loltolo-Lesapiti/lala-serenity", 
-    live: "https://www.lalaserenity.co.ke/",
-  },
+  title: "Lala Serenity",
+  description: "A full-stack hospitality and property management platform for Lala Serenity Kenya. It covers online bookings, a guest-facing website, and internal tools for staff, backed by a Rails API and PostgreSQL. Built with security in mind, with role-based access controls and vulnerability monitoring, and deployed on Vercel and Cloudflare for high availability.",
+  image: "/images/lala_serenity.PNG",
+  tech: ["Nextjs", "Python ", "JavaScript","TypeScript","SQL","React","Django","Vercel", "Cloudflare"],
+  github: "https://github.com/lalasereny/Qkejani_Frontend",
+  live: "https://lalaserenity.com/",
+ },
   {
     title: "Pista Strategies",
     description: "A polished, high-performance website built for a business consulting agency. It features a sleek modern interface, fully responsive design, optimized SEO, and a clean service-driven layout. One of my most refined builds, showcasing strong attention to detail and user-focused design.",
